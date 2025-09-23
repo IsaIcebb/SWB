@@ -1,1 +1,93 @@
-fwfr
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Echo</h1>
+    <?php echo "Escrevendo na tela"; ?>
+ 
+    <?php echo "oii"; ?>
+ 
+    <?php
+        if($nome == "isadora Moreti")
+        {
+            echo "É a isa"
+        }else{
+            echo "Não é a Isa"
+        }
+ 
+    ?>
+ 
+    <h2>Listas, Array chave Valor</h2>
+    <?php
+ 
+        $minhaLista= [];
+        $minhaLista[] = "Item 1";
+        $minhaLista[] = "Laranja";
+        $minhaLista[] = "Gol 1.6";
+        $minhaLista[] = "Casa Container";
+ 
+        echo"<pre>";
+        print_r($minhaLista);
+        echo"</pre>";
+ 
+        echo"<ol>";
+        for($i = 0; $i < count($minhaLista); $i++)
+        {
+            echo "<li> $minhalista[$i] </li>";
+        }
+ 
+ 
+        echo"</ol>";
+ 
+        $i = 0;
+        while($i < count($minhaLista))
+        {
+            echo"<h3>$minhaLista[$i]</h3>";
+            $1++
+        }
+ 
+        echo "<table border='2'>";
+        foreach($minhaLista as $item)
+        {
+            echo "<tr><td>$item</td></tr>";
+        }
+        echo "</table>";
+ 
+        $professores = []
+        $professores[] = [
+         "Id"=>"1",
+        "Nome"=>"Miguel",
+        "Ativo"=>"1"
+                        ];
+ 
+        $professores[] = [
+         "Id"=>"2",
+        "Nome"=>"Loira",
+        "Ativo"=>"1"
+                        ];
+ 
+        $professores[] = [
+         "Id"=>"3",
+        "Nome"=>"Miguel 2",
+        "Ativo"=>"0"
+                        ];
+ 
+        echo "<table border='2'/>";
+        foreach($professores as $professor)
+        {
+            echo"<tr>
+                <td>$professor[Id]</td>
+                <td>$professor[Nome]</td>
+                <td>$professor[Ativo]</td>
+            </tr>";
+        }
+        echo "</table>";
+    ?>
+</body>
+</html>
+ 
